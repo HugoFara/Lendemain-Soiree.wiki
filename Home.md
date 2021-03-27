@@ -8,9 +8,7 @@ Il contient notamment la résolution détaillée des énigmes.
 
 Vous cherchez à obtenir le code du téléphone. Pour cela, vous devez trouver les 4 livres colorés, et noter les chiffres qui y figurent. 
 
-1. La couleur de chaque livre correspond à une couleur d'éléments du tableau périodique, il faut faire l'association couleur du livre/nombre d'éléments portant cette couleur.
-2. Sur le mur sont des affiches de 4 films Rocky. Il faut associer l'ordre des affiches avec le nombre indiqué sur les livres, afin de les lire dans le bon ordre.
-3. Ensuite, il ne reste plus qu'à faire l'association ordre des films/nombre d'éléments, afin de taper le bon code sur téléphone. Le code est 6476.
-
-La porte est désormais devéroulliée et s'ouvre au survol.
+1. La couleur de chaque livre correspond à une couleur sur le tableau au mur. Ces quatre livres sont numérotés de 1 à 4. 
+2. Puis, il faut compter le nombre d'apparition de chaque couleur sur le tableau. 
+3. Ensuite, il ne reste plus qu'à taper le code dans le bon ordre. Le premier chiffre du code correspond au nombre de fois où la couleur du livre 1 apparait sur le tableau. Le code est 4565. 
 
